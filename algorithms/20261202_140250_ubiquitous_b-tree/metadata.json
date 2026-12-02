@@ -1,0 +1,12 @@
+{
+  "topic": "Ubiquitous B-Tree",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-02T14:02:50.395417+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
