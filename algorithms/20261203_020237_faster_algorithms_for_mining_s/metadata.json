@@ -1,0 +1,12 @@
+{
+  "topic": "Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-03T02:02:37.504027+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
