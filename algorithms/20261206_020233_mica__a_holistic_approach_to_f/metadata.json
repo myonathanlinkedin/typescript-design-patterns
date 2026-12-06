@@ -1,0 +1,13 @@
+{
+  "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-06T02:02:33.016246+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "types.ts",
+    "engine.ts",
+    "main.ts"
+  ]
+}
