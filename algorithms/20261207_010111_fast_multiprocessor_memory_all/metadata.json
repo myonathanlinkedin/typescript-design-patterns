@@ -1,0 +1,12 @@
+{
+  "topic": "Fast Multiprocessor Memory Allocation and Garbage Collection",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-07T01:01:11.558466+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
