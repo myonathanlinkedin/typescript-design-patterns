@@ -1,0 +1,13 @@
+{
+  "topic": "Better reporting of interventions: template for intervention description and replication",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-08T23:02:37.179867+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "types.ts",
+    "engine.ts",
+    "main.ts"
+  ]
+}
