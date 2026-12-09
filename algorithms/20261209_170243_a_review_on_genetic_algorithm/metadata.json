@@ -1,0 +1,13 @@
+{
+  "topic": "A review on genetic algorithm: past, present, and future",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-09T17:02:43.757330+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "types.ts",
+    "engine.ts",
+    "main.ts"
+  ]
+}
