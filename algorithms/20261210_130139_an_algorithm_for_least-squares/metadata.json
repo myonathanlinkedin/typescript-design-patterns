@@ -1,0 +1,12 @@
+{
+  "topic": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-10T13:01:39.048450+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
