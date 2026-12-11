@@ -1,0 +1,13 @@
+{
+  "topic": "Towards Characterizing Farthest Neighbor Graphs",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-11T17:02:57.757645+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "types.ts",
+    "engine.ts",
+    "main.ts"
+  ]
+}
