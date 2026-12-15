@@ -1,0 +1,12 @@
+{
+  "topic": "Efficiently computing static single assignment form and the control dependence graph",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-15T17:01:43.944410+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
