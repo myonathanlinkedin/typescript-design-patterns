@@ -1,0 +1,12 @@
+{
+  "topic": "A survey on the evolution of stream processing systems",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-16T05:02:48.169772+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
