@@ -1,0 +1,12 @@
+{
+  "topic": "NUMA-Aware Ticket Spinlock with Exponential Backoff",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-18T14:02:53.042264+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
