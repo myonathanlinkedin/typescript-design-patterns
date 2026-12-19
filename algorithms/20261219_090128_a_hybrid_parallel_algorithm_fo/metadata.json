@@ -1,0 +1,13 @@
+{
+  "topic": "A hybrid parallel algorithm for large sparse linear systems",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-19T09:01:28.566335+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "types.ts",
+    "engine.ts",
+    "main.ts"
+  ]
+}
