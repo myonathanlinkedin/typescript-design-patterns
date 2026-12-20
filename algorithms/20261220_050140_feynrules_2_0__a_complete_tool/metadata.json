@@ -1,0 +1,11 @@
+{
+  "topic": "FeynRules 2.0 \u2014 A complete toolbox for tree-level phenomenology",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-20T05:01:40.953934+00:00",
+  "source_file": "types.ts",
+  "files": [
+    "types.ts"
+  ]
+}
