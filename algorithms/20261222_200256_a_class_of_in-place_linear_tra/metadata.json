@@ -1,0 +1,12 @@
+{
+  "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-22T20:02:56.394721+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
