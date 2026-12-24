@@ -1,0 +1,13 @@
+{
+  "topic": "Cache-Oblivious Buffer Heap and Cache-Efficient Computation of Shortest Paths in Graphs",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-24T23:02:47.509400+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "types.ts",
+    "engine.ts",
+    "main.ts"
+  ]
+}
