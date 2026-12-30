@@ -1,0 +1,12 @@
+{
+  "topic": "Choosing Shortest Decimals in Vector Lanes: Fast Conversion of Floating-Point Arrays to Text",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2026-12-30T20:02:45.992661+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "core.ts",
+    "main.ts"
+  ]
+}
