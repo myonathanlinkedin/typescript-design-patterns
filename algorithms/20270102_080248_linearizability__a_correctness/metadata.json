@@ -1,0 +1,13 @@
+{
+  "topic": "Linearizability: a correctness condition for concurrent objects",
+  "language": "TypeScript",
+  "extension": ".ts",
+  "category": "typescript",
+  "timestamp_utc": "2027-01-02T08:02:48.890841+00:00",
+  "source_file": "main.ts",
+  "files": [
+    "types.ts",
+    "engine.ts",
+    "main.ts"
+  ]
+}
